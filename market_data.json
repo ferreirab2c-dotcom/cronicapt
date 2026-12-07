@@ -1,119 +1,119 @@
 {
   "indices": {
     "psi20": {
-      "price": 9489.66,
-      "chg": 1.8656355934932392
+      "price": 9624.4,
+      "chg": 0.8572087271812637
     },
     "ibex": {
-      "price": 19386.6,
-      "chg": 1.0713671270156562
+      "price": 19466.3,
+      "chg": 0.3722781670714327
     },
     "gspc": {
-      "price": 7297.49,
-      "chg": 1.6954136315938346
+      "price": 7297.07,
+      "chg": -0.005755403570269679
     },
     "ixic": {
-      "price": 24129.5,
-      "chg": 1.048192569265299
+      "price": 24186.78,
+      "chg": 0.23738577260199686
     },
     "stoxx": {
-      "price": 6089.2,
-      "chg": 0.24249029133405156
+      "price": 6201.54,
+      "chg": 1.796591974182913
     }
   },
   "etfs": {
     "VWCE.DE": {
-      "price": 165.46,
-      "chg": 3.8408434793523307
+      "price": 168.96,
+      "chg": 2.1153148797292394
     },
     "IWDA.AS": {
-      "price": 127.23,
-      "chg": 0.3707794256863355
+      "price": 129.65,
+      "chg": 0.7773027594247959
     },
     "EQQQ.DE": {
-      "price": 594.3,
-      "chg": 4.044117647058807
+      "price": 610.3,
+      "chg": 2.6922429749284875
     },
     "SUSW.L": {
-      "price": 13.935,
-      "chg": 4.303892215568871
+      "price": 14.265,
+      "chg": 2.3681377825618948
     }
   },
   "stocks": {
     "NVDA": {
-      "price": 150.49,
-      "chg": 3.08946431017949
+      "price": 138.81,
+      "chg": -7.761313044056088
     },
     "AMD": {
-      "price": 424.54,
-      "chg": -13.215723951838749
+      "price": 451.14,
+      "chg": 6.265605125547643
     },
     "META": {
-      "price": 628.96,
-      "chg": 5.491261614840161
+      "price": 625.7,
+      "chg": -0.518315950139912
     },
     "AAPL": {
-      "price": 358.54,
-      "chg": 2.6717447953953326
+      "price": 345.87,
+      "chg": -3.533775868801254
     },
     "TSLA": {
-      "price": 400,
-      "chg": 6.834753345263207
+      "price": 410.65,
+      "chg": 2.6624999999999943
     }
   },
   "commodities": {
     "gold": {
-      "price": 3694,
-      "chg": 1.1666757955852525
+      "price": 3797.9,
+      "chg": 4.691677922650723
     },
     "silver": {
-      "price": 44.31,
-      "chg": 2.695436530929158
+      "price": 46.37,
+      "chg": 8.34618440114023
     },
     "wti": {
-      "price": 83.35,
-      "chg": 3.9665710365473275
+      "price": 84.03,
+      "chg": -2.75431084365235
     },
     "brent": {
-      "price": 91.04,
-      "chg": 1.868636007608819
+      "price": 92.65,
+      "chg": -2.257622112037135
     },
     "gas": {
-      "price": 3.436,
-      "chg": 7.914572864321601
+      "price": 3.515,
+      "chg": 0.8608321377331493
     },
     "copper": {
-      "price": 5.602,
-      "chg": -0.4442864759196636
+      "price": 5.628,
+      "chg": 2.2529069767441965
     },
     "coffee": {
-      "price": 265.65,
-      "chg": -3.171131765992362
+      "price": 275,
+      "chg": 2.8999064546304956
     },
     "wheat": {
-      "price": 593.75,
-      "chg": 2.902946273830156
+      "price": 584,
+      "chg": 3.454384410983171
     },
     "platina": {
-      "price": 1325.9,
-      "chg": 0.20405078597340126
+      "price": 1369.7,
+      "chg": 5.7846771702193465
     }
   },
   "news": {
-    "generated": "2026-11-30T02:25:39.635Z",
+    "generated": "2026-12-07T02:14:18.320Z",
     "buckets": {
       "resumo": [
         {
-          "t": "ECO da Semana: Inflação, debate de urgência sobre OE2027 e emprego nos EUA",
+          "t": "Le Pen propõe aliança entre França, Itália e Espanha para reformar a UE",
           "src": "ECO",
-          "d": "Sun, 29 Nov 2026 18:59:00 +0000",
-          "l": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/"
+          "d": "Sun, 06 Dec 2026 19:52:32 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/le-pen-propoe-alianca-entre-franca-italia-e-espanha-para-reformar-a-ue/"
         },
         {
-          "t": "YSL Beauty: “Quando tens a coroa, tens de a conservar”",
+          "t": "ECO da Semana: Fed, inflação nos EUA e Hernández de Cos ouvido em Bruxelas",
           "src": "ECO",
-          "d": "Sun, 29 Nov 2026 13:14:54 +0000",
-          "l": "https://eco.sapo.pt/entrevista/ysl-beauty-quando-tens-a-coroa-tens-de-a-conservar/"
+          "d": "Sun, 06 Dec 2026 19:28:01 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/eco-da-semana-fed-inflacao-nos-eua-e-hernandez-de-cos-ouvido-em-bruxelas/"
         },
         {
           "t": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
@@ -128,54 +128,54 @@
           "l": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main"
         },
         {
-          "t": "Boris Vujčić: Interview with Kurier",
+          "t": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
           "src": "BCE",
-          "d": "Sat, 28 Nov 2026 09:00:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
+          "d": "Fri, 04 Dec 2026 14:00:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf"
         },
         {
-          "t": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+          "t": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
           "src": "Cointelegraph",
-          "d": "Sun, 29 Nov 2026 23:10:47 +0000",
-          "l": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Mon, 07 Dec 2026 00:57:00 +0000",
+          "l": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
       "macro": [
         {
-          "t": "ECO da Semana: Inflação, debate de urgência sobre OE2027 e emprego nos EUA",
+          "t": "Le Pen propõe aliança entre França, Itália e Espanha para reformar a UE",
           "src": "ECO",
-          "d": "Sun, 29 Nov 2026 18:59:00 +0000",
-          "l": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/"
+          "d": "Sun, 06 Dec 2026 19:52:32 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/le-pen-propoe-alianca-entre-franca-italia-e-espanha-para-reformar-a-ue/"
         },
         {
-          "t": "YSL Beauty: “Quando tens a coroa, tens de a conservar”",
+          "t": "ECO da Semana: Fed, inflação nos EUA e Hernández de Cos ouvido em Bruxelas",
           "src": "ECO",
-          "d": "Sun, 29 Nov 2026 13:14:54 +0000",
-          "l": "https://eco.sapo.pt/entrevista/ysl-beauty-quando-tens-a-coroa-tens-de-a-conservar/"
+          "d": "Sun, 06 Dec 2026 19:28:01 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/eco-da-semana-fed-inflacao-nos-eua-e-hernandez-de-cos-ouvido-em-bruxelas/"
         },
         {
-          "t": "S&P revê outlook da França para negativo",
+          "t": "Governo quer privatização de 100% da TAP já",
           "src": "ECO",
-          "d": "Sun, 29 Nov 2026 08:28:36 +0000",
-          "l": "https://eco.sapo.pt/2026/11/29/sp-reve-outlook-da-franca-para-negativo/"
+          "d": "Sun, 06 Dec 2026 19:27:21 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/governo-quer-privatizacao-de-100-da-tap-ja/"
         },
         {
-          "t": "Contratação para fábrica da Lego que vai criar mil empregos em Estarreja arranca já em janeiro",
+          "t": "Prévoir Portugal quer atingir 40 milhões de euros em prémios em 2026",
           "src": "ECO",
-          "d": "Sat, 28 Nov 2026 17:42:03 +0000",
-          "l": "https://eco.sapo.pt/2026/11/28/contratacao-para-fabrica-da-lego-que-vai-criar-mil-empregos-em-estarreja-arranca-ja-em-janeiro/"
+          "d": "Sun, 06 Dec 2026 16:52:18 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/prevoir-portugal-quer-atingir-40-milhoes-de-euros-em-premios-em-2026/"
         },
         {
-          "t": "Boris Vujčić: Interview with Kurier",
+          "t": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
           "src": "BCE",
-          "d": "Sat, 28 Nov 2026 09:00:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
+          "d": "Fri, 04 Dec 2026 14:00:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf"
         },
         {
-          "t": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "t": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
           "src": "BCE",
-          "d": "Fri, 27 Nov 2026 15:00:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html"
+          "d": "Fri, 04 Dec 2026 09:15:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
         }
       ],
       "stocks": [
@@ -210,10 +210,10 @@
           "l": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
         },
         {
-          "t": "Morreu o presidente da EDIA, José Pedro Salema, aos 53 anos",
+          "t": "Le Pen propõe aliança entre França, Itália e Espanha para reformar a UE",
           "src": "ECO",
-          "d": "Sun, 29 Nov 2026 22:27:32 +0000",
-          "l": "https://eco.sapo.pt/2026/11/29/morreu-o-presidente-da-edia-jose-pedro-salema-aos-53-anos/"
+          "d": "Sun, 06 Dec 2026 19:52:32 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/le-pen-propoe-alianca-entre-franca-italia-e-espanha-para-reformar-a-ue/"
         }
       ],
       "commodities": [
@@ -240,113 +240,107 @@
           "src": "WSJ",
           "d": "Mon, 27 Jan 2025 06:57:00 -0500",
           "l": "https://www.wsj.com/articles/natural-gas-firm-diversified-energy-nears-deal-for-permian-basin-player-4c1c5ff5?mod=rss_markets_main"
-        },
-        {
-          "t": "OPEP+ tem acordo de princípio para manter quotas",
-          "src": "ECO",
-          "d": "Sun, 29 Nov 2026 12:01:10 +0000",
-          "l": "https://eco.sapo.pt/2026/11/29/opep-tem-acordo-de-principio-para-manter-quotas/"
         }
       ],
       "cripto": [
         {
-          "t": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+          "t": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
           "src": "Cointelegraph",
-          "d": "Sun, 29 Nov 2026 23:10:47 +0000",
-          "l": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Mon, 07 Dec 2026 00:57:00 +0000",
+          "l": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "t": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+          "src": "Cointelegraph",
+          "d": "Sun, 06 Dec 2026 23:49:31 +0000",
+          "l": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "t": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+          "src": "Cointelegraph",
+          "d": "Sun, 06 Dec 2026 23:18:18 +0000",
+          "l": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         },
         {
           "t": "Here’s what happened in crypto today",
           "src": "Cointelegraph",
-          "d": "Sun, 29 Nov 2026 13:22:00 +0000",
+          "d": "Sun, 06 Dec 2026 14:20:00 +0000",
           "l": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         },
         {
-          "t": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+          "t": "Payward wins conditional OCC approval for US national trust bank",
           "src": "Cointelegraph",
-          "d": "Sun, 29 Nov 2026 13:18:00 +0000",
-          "l": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "t": "AI agents can already move money — who is accountable when they get it wrong?",
-          "src": "Cointelegraph",
-          "d": "Sun, 29 Nov 2026 11:30:00 +0000",
-          "l": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "t": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-          "src": "Cointelegraph",
-          "d": "Sun, 29 Nov 2026 10:38:00 +0000",
-          "l": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sun, 06 Dec 2026 14:08:00 +0000",
+          "l": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
       "realestate": [
         {
-          "t": "YSL Beauty: “Quando tens a coroa, tens de a conservar”",
+          "t": "Daniel Riscado lidera nova empresa de inovação e capital de risco da Fidelidade",
           "src": "ECO",
-          "d": "Sun, 29 Nov 2026 13:14:54 +0000",
-          "l": "https://eco.sapo.pt/entrevista/ysl-beauty-quando-tens-a-coroa-tens-de-a-conservar/"
+          "d": "Sun, 06 Dec 2026 15:39:24 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/daniel-riscado-lidera-nova-empresa-de-inovacao-e-capital-de-risco-da-fidelidade/"
         },
         {
-          "t": "Imigração, salários e habitação: as “dores de crescimento” da economia espanhola",
+          "t": "“Países como a Alemanha estão a facilitar recrutamento de alunos internacionais. Portugal não tem estratégia clara”",
           "src": "ECO",
-          "d": "Sat, 28 Nov 2026 10:08:08 +0000",
-          "l": "https://eco.sapo.pt/especiais/imigracao-salarios-e-habitacao-as-dores-de-crescimento-da-economia-espanhola/"
+          "d": "Sun, 06 Dec 2026 15:20:19 +0000",
+          "l": "https://eco.sapo.pt/entrevista/paises-como-a-alemanha-estao-a-facilitar-recrutamento-de-alunos-internacionais-portugal-nao-tem-estrategia-clara/"
+        },
+        {
+          "t": "Governo aposta no aeroporto de Alcochete em 2035",
+          "src": "ECO",
+          "d": "Sun, 06 Dec 2026 12:54:37 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/governo-aposta-no-aeroporto-de-alcochete-em-2035/"
+        },
+        {
+          "t": "Vai renovar o seguro da casa? Saiba o que muda em 2027 e que cuidados deve ter",
+          "src": "ECO",
+          "d": "Sat, 05 Dec 2026 13:45:19 +0000",
+          "l": "https://eco.sapo.pt/descodificador/vai-renovar-o-seguro-da-casa-saiba-o-que-muda-em-2027-e-que-cuidados-deve-ter/"
         }
       ],
       "alternativos": [
         {
-          "t": "ECO da Semana: Inflação, debate de urgência sobre OE2027 e emprego nos EUA",
+          "t": "ECO da Semana: Fed, inflação nos EUA e Hernández de Cos ouvido em Bruxelas",
           "src": "ECO",
-          "d": "Sun, 29 Nov 2026 18:59:00 +0000",
-          "l": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/"
+          "d": "Sun, 06 Dec 2026 19:28:01 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/eco-da-semana-fed-inflacao-nos-eua-e-hernandez-de-cos-ouvido-em-bruxelas/"
         },
         {
-          "t": "Imigração, salários e habitação: as “dores de crescimento” da economia espanhola",
+          "t": "“Há um défice de 35% no financiamento das escolas profissionais só com a inflação”",
           "src": "ECO",
-          "d": "Sat, 28 Nov 2026 10:08:08 +0000",
-          "l": "https://eco.sapo.pt/especiais/imigracao-salarios-e-habitacao-as-dores-de-crescimento-da-economia-espanhola/"
+          "d": "Sat, 05 Dec 2026 18:00:16 +0000",
+          "l": "https://eco.sapo.pt/entrevista/ha-um-defice-de-35-no-financiamento-das-escolas-profissionais-so-na-inflacao/"
         },
         {
-          "t": "Boris Vujčić: Interview with Kurier",
+          "t": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
           "src": "BCE",
-          "d": "Sat, 28 Nov 2026 09:00:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
+          "d": "Fri, 04 Dec 2026 14:00:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf"
         }
       ],
       "geral": [
         {
-          "t": "ECO da Semana: Inflação, debate de urgência sobre OE2027 e emprego nos EUA",
+          "t": "Le Pen propõe aliança entre França, Itália e Espanha para reformar a UE",
           "src": "ECO",
-          "d": "Sun, 29 Nov 2026 18:59:00 +0000",
-          "l": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/"
+          "d": "Sun, 06 Dec 2026 19:52:32 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/le-pen-propoe-alianca-entre-franca-italia-e-espanha-para-reformar-a-ue/"
         },
         {
-          "t": "YSL Beauty: “Quando tens a coroa, tens de a conservar”",
+          "t": "ECO da Semana: Fed, inflação nos EUA e Hernández de Cos ouvido em Bruxelas",
           "src": "ECO",
-          "d": "Sun, 29 Nov 2026 13:14:54 +0000",
-          "l": "https://eco.sapo.pt/entrevista/ysl-beauty-quando-tens-a-coroa-tens-de-a-conservar/"
+          "d": "Sun, 06 Dec 2026 19:28:01 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/eco-da-semana-fed-inflacao-nos-eua-e-hernandez-de-cos-ouvido-em-bruxelas/"
         },
         {
-          "t": "S&P revê outlook da França para negativo",
+          "t": "Governo quer privatização de 100% da TAP já",
           "src": "ECO",
-          "d": "Sun, 29 Nov 2026 08:28:36 +0000",
-          "l": "https://eco.sapo.pt/2026/11/29/sp-reve-outlook-da-franca-para-negativo/"
-        },
-        {
-          "t": "Morreu o presidente da EDIA, José Pedro Salema, aos 53 anos",
-          "src": "ECO",
-          "d": "Sun, 29 Nov 2026 22:27:32 +0000",
-          "l": "https://eco.sapo.pt/2026/11/29/morreu-o-presidente-da-edia-jose-pedro-salema-aos-53-anos/"
-        },
-        {
-          "t": "Chega faz aditamento ao seu projeto de revisão constitucional sobre acesso à reforma",
-          "src": "ECO",
-          "d": "Sun, 29 Nov 2026 19:12:47 +0000",
-          "l": "https://eco.sapo.pt/2026/11/29/chega-faz-aditamento-ao-seu-projeto-de-revisao-constitucional-sobre-acesso-a-reforma/"
+          "d": "Sun, 06 Dec 2026 19:27:21 +0000",
+          "l": "https://eco.sapo.pt/2026/12/06/governo-quer-privatizacao-de-100-da-tap-ja/"
         }
       ]
     }
   },
-  "updated": "2026-11-30T02:25:39.635Z"
+  "updated": "2026-12-07T02:14:18.320Z"
 }
