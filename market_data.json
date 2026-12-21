@@ -1,119 +1,119 @@
 {
   "indices": {
     "psi20": {
-      "price": 9517.36,
-      "chg": -1.3839095132899195
+      "price": 9437.37,
+      "chg": -0.5030005018407766
     },
     "ibex": {
-      "price": 19074,
-      "chg": -1.6793987566882096
+      "price": 19003.5,
+      "chg": -0.07834518150844158
     },
     "gspc": {
-      "price": 7066.17,
-      "chg": -3.164283746764107
+      "price": 7301.33,
+      "chg": 3.32796974881725
     },
     "ixic": {
-      "price": 23587.96,
-      "chg": -2.4758153007552046
+      "price": 24888.18,
+      "chg": 5.512218945597675
     },
     "stoxx": {
-      "price": 6090.64,
-      "chg": -1.3481009480277293
+      "price": 6120.59,
+      "chg": 0.747965070821305
     }
   },
   "etfs": {
     "VWCE.DE": {
-      "price": 164.96,
-      "chg": -0.7699711260827725
+      "price": 169.28,
+      "chg": 2.5939393939393947
     },
     "IWDA.AS": {
-      "price": 126.68,
-      "chg": -0.705439724094679
+      "price": 130.15,
+      "chg": 3.064618308520751
     },
     "EQQQ.DE": {
-      "price": 598.7,
-      "chg": 0.7573207674183776
+      "price": 633.2,
+      "chg": 5.62135112593829
     },
     "SUSW.L": {
-      "price": 13.8,
-      "chg": -1.1107130060910022
+      "price": 14.23,
+      "chg": 3.078594712060853
     }
   },
   "stocks": {
     "NVDA": {
-      "price": 127.53,
-      "chg": -8.126215690512211
+      "price": 141.22,
+      "chg": 10.734729083352935
     },
     "AMD": {
-      "price": 420.28,
-      "chg": -6.840448641220023
+      "price": 512.84,
+      "chg": 22.02341296278673
     },
     "META": {
-      "price": 687.34,
-      "chg": 9.851366469554096
+      "price": 712.46,
+      "chg": 3.654668722902785
     },
     "AAPL": {
-      "price": 338.65,
-      "chg": -2.087489519183516
+      "price": 337.76,
+      "chg": -0.26280820906540275
     },
     "TSLA": {
-      "price": 349.17,
-      "chg": -14.971386825764025
+      "price": 393.33,
+      "chg": 12.647134633559576
     }
   },
   "commodities": {
     "gold": {
-      "price": 3712.6,
-      "chg": -2.3462570361407824
+      "price": 3690.2,
+      "chg": -1.2813996415291216
     },
     "silver": {
-      "price": 42.905,
-      "chg": -5.634856049442448
+      "price": 43.515,
+      "chg": 1.3437980343751412
     },
     "wti": {
-      "price": 77.97,
-      "chg": -4.926228508718456
+      "price": 81.14,
+      "chg": 6.650893796004209
     },
     "brent": {
-      "price": 83.89,
-      "chg": -6.477146042363437
+      "price": 88.29,
+      "chg": 6.156065889142725
     },
     "gas": {
-      "price": 3.926,
-      "chg": 7.620614035087719
+      "price": 3.519,
+      "chg": -8.644859813084107
     },
     "copper": {
-      "price": 5.402,
-      "chg": -3.1552527787737565
+      "price": 5.49,
+      "chg": 4.69107551487415
     },
     "coffee": {
-      "price": 279.2,
-      "chg": 0.16143497757847128
+      "price": 279.3,
+      "chg": -0.49875311720697446
     },
     "wheat": {
-      "price": 558,
-      "chg": 3.429101019462465
+      "price": 550.5,
+      "chg": -2.176810306530431
     },
     "platina": {
-      "price": 1269.1,
-      "chg": -6.380938329890824
+      "price": 1334.5,
+      "chg": 2.2135416666666736
     }
   },
   "news": {
-    "generated": "2026-12-14T09:19:51.258Z",
+    "generated": "2026-12-21T00:08:56.085Z",
     "buckets": {
       "resumo": [
         {
-          "t": "E se o envelhecimento for, na verdade, inflacionista?",
+          "t": "Juros dos EUA mudam apostas nos mercados emergentes",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:31:23 +0000",
-          "l": "https://eco.sapo.pt/opiniao/e-se-o-envelhecimento-for-na-verdade-inflacionista/"
+          "d": "Sun, 20 Dec 2026 21:36:46 +0000",
+          "l": "https://eco.sapo.pt/2026/12/20/juros-dos-eua-mudam-apostas-nos-mercados-emergentes/"
         },
         {
-          "t": "Xi Jinping diz que China “não é a fonte dos problemas” da UE e defende diálogo",
+          "t": "ECO da Semana: projeções do BdP, o 'Santa Rally' e o OE2027",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:17:36 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/xi-jinping-diz-que-china-nao-e-a-fonte-dos-problemas-da-ue-e-defende-dialogo/"
+          "d": "Sun, 20 Dec 2026 17:18:37 +0000",
+          "l": "https://eco.sapo.pt/2026/12/20/eco-da-semana-projecoes-do-banco-de-portugal-o-santa-rally-e-o-oe2027/"
         },
         {
           "t": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
@@ -128,54 +128,54 @@
           "l": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main"
         },
         {
-          "t": "Frank Elderson: Interview with Milano Finanza",
+          "t": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
           "src": "BCE",
-          "d": "Thu, 10 Dec 2026 08:00:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+          "d": "Fri, 18 Dec 2026 15:00:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
         },
         {
-          "t": "Worst December in 13 years? Three things to know in Bitcoin this week",
+          "t": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
           "src": "Cointelegraph",
-          "d": "Mon, 14 Dec 2026 08:13:59 +0000",
-          "l": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sun, 20 Dec 2026 19:00:00 +0000",
+          "l": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
       "macro": [
         {
-          "t": "E se o envelhecimento for, na verdade, inflacionista?",
+          "t": "Juros dos EUA mudam apostas nos mercados emergentes",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:31:23 +0000",
-          "l": "https://eco.sapo.pt/opiniao/e-se-o-envelhecimento-for-na-verdade-inflacionista/"
+          "d": "Sun, 20 Dec 2026 21:36:46 +0000",
+          "l": "https://eco.sapo.pt/2026/12/20/juros-dos-eua-mudam-apostas-nos-mercados-emergentes/"
         },
         {
-          "t": "Xi Jinping diz que China “não é a fonte dos problemas” da UE e defende diálogo",
+          "t": "ECO da Semana: projeções do BdP, o 'Santa Rally' e o OE2027",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:17:36 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/xi-jinping-diz-que-china-nao-e-a-fonte-dos-problemas-da-ue-e-defende-dialogo/"
+          "d": "Sun, 20 Dec 2026 17:18:37 +0000",
+          "l": "https://eco.sapo.pt/2026/12/20/eco-da-semana-projecoes-do-banco-de-portugal-o-santa-rally-e-o-oe2027/"
         },
         {
-          "t": "O dia em direto nos mercados e na economia – 14 de dezembro",
+          "t": "Inspeção automóvel: o que muda nas novas regras europeias?",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:06:52 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/o-dia-em-direto-nos-mercados-e-na-economia-14-de-dezembro-2/"
+          "d": "Sun, 20 Dec 2026 13:12:03 +0000",
+          "l": "https://eco.sapo.pt/descodificador/inspecao-automovel-o-que-muda-com-as-novas-regras-europeias/"
         },
         {
-          "t": "Portugal lidera preocupação europeia com dependência de infraestruturas espaciais",
+          "t": "Lucro das seguradoras sobe 16,7% apesar das tempestades",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:01:13 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/portugal-lidera-preocupacao-europeia-com-dependencia-de-infraestruturas-espaciais/"
+          "d": "Sun, 20 Dec 2026 12:19:41 +0000",
+          "l": "https://eco.sapo.pt/2026/12/20/lucro-de-seguradoras-sobe-167-para-488-milhoes-de-euros-ate-junho-apesar-das-tempestades/"
         },
         {
-          "t": "Frank Elderson: Interview with Milano Finanza",
+          "t": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
           "src": "BCE",
-          "d": "Thu, 10 Dec 2026 08:00:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+          "d": "Fri, 18 Dec 2026 15:00:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
         },
         {
-          "t": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+          "t": "ECB wage tracker at 2.7% in 2027",
           "src": "BCE",
-          "d": "Wed, 09 Dec 2026 18:30:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
+          "d": "Fri, 18 Dec 2026 10:00:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
         }
       ],
       "stocks": [
@@ -210,10 +210,10 @@
           "l": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
         },
         {
-          "t": "Airbnb cobra taxa turística a menores apesar da isenção dos municípios",
+          "t": "Juros dos EUA mudam apostas nos mercados emergentes",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:57:53 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/airbnb-cobra-taxa-turistica-a-menores-apesar-da-isencao-dos-municipios/"
+          "d": "Sun, 20 Dec 2026 21:36:46 +0000",
+          "l": "https://eco.sapo.pt/2026/12/20/juros-dos-eua-mudam-apostas-nos-mercados-emergentes/"
         }
       ],
       "commodities": [
@@ -240,119 +240,88 @@
           "src": "WSJ",
           "d": "Mon, 27 Jan 2025 06:57:00 -0500",
           "l": "https://www.wsj.com/articles/natural-gas-firm-diversified-energy-nears-deal-for-permian-basin-player-4c1c5ff5?mod=rss_markets_main"
-        },
-        {
-          "t": "Portugal lidera preocupação europeia com dependência de infraestruturas espaciais",
-          "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:01:13 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/portugal-lidera-preocupacao-europeia-com-dependencia-de-infraestruturas-espaciais/"
         }
       ],
       "cripto": [
         {
-          "t": "Worst December in 13 years? Three things to know in Bitcoin this week",
+          "t": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
           "src": "Cointelegraph",
-          "d": "Mon, 14 Dec 2026 08:13:59 +0000",
-          "l": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sun, 20 Dec 2026 19:00:00 +0000",
+          "l": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         },
         {
-          "t": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+          "t": "How the fight against financial crime is helping criminals",
           "src": "Cointelegraph",
-          "d": "Mon, 14 Dec 2026 07:36:02 +0000",
-          "l": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sun, 20 Dec 2026 14:00:00 +0000",
+          "l": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         },
         {
           "t": "Here’s what happened in crypto today",
           "src": "Cointelegraph",
-          "d": "Mon, 14 Dec 2026 05:54:37 +0000",
+          "d": "Sun, 20 Dec 2026 12:15:00 +0000",
           "l": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         },
         {
-          "t": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+          "t": "Microsoft accelerates post-quantum encryption development: Reuters",
           "src": "Cointelegraph",
-          "d": "Mon, 14 Dec 2026 02:25:13 +0000",
-          "l": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sun, 20 Dec 2026 11:53:00 +0000",
+          "l": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         },
         {
-          "t": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+          "t": "Ethereum wallets should be quantum-safe without moving funds in 2027",
           "src": "Cointelegraph",
-          "d": "Mon, 14 Dec 2026 00:02:43 +0000",
-          "l": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sun, 20 Dec 2026 09:05:00 +0000",
+          "l": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
-      "realestate": [
-        {
-          "t": "Comporta e Quinta do Lago no mapa internacional de luxo",
-          "src": "ECO",
-          "d": "Mon, 14 Dec 2026 08:24:47 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/comporta-e-quinta-do-lago-no-mapa-internacional-de-luxo/"
-        },
-        {
-          "t": "“Vamos fazer obra no território de Lisboa, visto que mais ninguém a faz”",
-          "src": "ECO",
-          "d": "Mon, 14 Dec 2026 06:38:15 +0000",
-          "l": "https://eco.sapo.pt/entrevista/vamos-fazer-obra-no-territorio-de-lisboa-visto-que-mais-ninguem-a-faz/"
-        },
-        {
-          "t": "Oeiras e Amadora discutem fim do sistema de água e saneamento comuns. “Não depende de nós”",
-          "src": "ECO",
-          "d": "Mon, 14 Dec 2026 06:37:58 +0000",
-          "l": "https://eco.sapo.pt/entrevista/oeiras-e-amadora-discutem-fim-do-sistema-de-agua-e-saneamento-comuns-nao-depende-de-nos-diz-vice-de-isaltino-morais/"
-        },
-        {
-          "t": "Vasco dá lugar aos Super Oceanários. Erro ou evolução? Oceanário “não pretende apagar o legado”",
-          "src": "ECO",
-          "d": "Mon, 14 Dec 2026 06:36:28 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/vasco-da-lugar-aos-super-oceanarios-erro-ou-evolucao-oceanario-nao-pretende-apagar-o-legado/"
-        }
-      ],
+      "realestate": [],
       "alternativos": [
         {
-          "t": "E se o envelhecimento for, na verdade, inflacionista?",
+          "t": "ECO da Semana: projeções do BdP, o 'Santa Rally' e o OE2027",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:31:23 +0000",
-          "l": "https://eco.sapo.pt/opiniao/e-se-o-envelhecimento-for-na-verdade-inflacionista/"
+          "d": "Sun, 20 Dec 2026 17:18:37 +0000",
+          "l": "https://eco.sapo.pt/2026/12/20/eco-da-semana-projecoes-do-banco-de-portugal-o-santa-rally-e-o-oe2027/"
         },
         {
-          "t": "Frank Elderson: Interview with Milano Finanza",
+          "t": "Governo brasileiro propõe adiar entrada da reforma fiscal",
+          "src": "ECO",
+          "d": "Sun, 20 Dec 2026 10:27:56 +0000",
+          "l": "https://eco.sapo.pt/2026/12/20/governo-brasileiro-propoe-adiar-entrada-em-vigor-da-reforma-fiscal/"
+        },
+        {
+          "t": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
           "src": "BCE",
-          "d": "Thu, 10 Dec 2026 08:00:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+          "d": "Fri, 18 Dec 2026 15:00:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
         }
       ],
       "geral": [
         {
-          "t": "E se o envelhecimento for, na verdade, inflacionista?",
+          "t": "Juros dos EUA mudam apostas nos mercados emergentes",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:31:23 +0000",
-          "l": "https://eco.sapo.pt/opiniao/e-se-o-envelhecimento-for-na-verdade-inflacionista/"
+          "d": "Sun, 20 Dec 2026 21:36:46 +0000",
+          "l": "https://eco.sapo.pt/2026/12/20/juros-dos-eua-mudam-apostas-nos-mercados-emergentes/"
         },
         {
-          "t": "Xi Jinping diz que China “não é a fonte dos problemas” da UE e defende diálogo",
+          "t": "ECO da Semana: projeções do BdP, o 'Santa Rally' e o OE2027",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:17:36 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/xi-jinping-diz-que-china-nao-e-a-fonte-dos-problemas-da-ue-e-defende-dialogo/"
+          "d": "Sun, 20 Dec 2026 17:18:37 +0000",
+          "l": "https://eco.sapo.pt/2026/12/20/eco-da-semana-projecoes-do-banco-de-portugal-o-santa-rally-e-o-oe2027/"
         },
         {
-          "t": "O dia em direto nos mercados e na economia – 14 de dezembro",
+          "t": "Inspeção automóvel: o que muda nas novas regras europeias?",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 07:06:52 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/o-dia-em-direto-nos-mercados-e-na-economia-14-de-dezembro-2/"
+          "d": "Sun, 20 Dec 2026 13:12:03 +0000",
+          "l": "https://eco.sapo.pt/descodificador/inspecao-automovel-o-que-muda-com-as-novas-regras-europeias/"
         },
         {
-          "t": "Comporta e Quinta do Lago no mapa internacional de luxo",
+          "t": "Aviação prevê recorde de passageiros no Natal",
           "src": "ECO",
-          "d": "Mon, 14 Dec 2026 08:24:47 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/comporta-e-quinta-do-lago-no-mapa-internacional-de-luxo/"
-        },
-        {
-          "t": "Pedro Franca Pinto: “Eu já tive muitos insucessos, mas tento aprender com todos”",
-          "src": "ECO",
-          "d": "Mon, 14 Dec 2026 08:00:32 +0000",
-          "l": "https://eco.sapo.pt/2026/12/14/pedro-franca-pinto-eu-ja-tive-muitos-insucessos-mas-tento-aprender-com-todos/"
+          "d": "Sun, 20 Dec 2026 21:28:50 +0000",
+          "l": "https://eco.sapo.pt/2026/12/20/aviacao-preve-recorde-de-passageiros-no-natal/"
         }
       ]
     }
   },
-  "updated": "2026-12-14T09:19:51.258Z"
+  "updated": "2026-12-21T00:08:56.085Z"
 }
