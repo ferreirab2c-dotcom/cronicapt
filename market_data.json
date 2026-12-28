@@ -1,119 +1,119 @@
 {
   "indices": {
     "psi20": {
-      "price": 9437.37,
-      "chg": -0.5030005018407766
+      "price": 9787.98,
+      "chg": 3.7151240229004348
     },
     "ibex": {
-      "price": 19003.5,
-      "chg": -0.07834518150844158
+      "price": 19532.3,
+      "chg": 2.7826453021811735
     },
     "gspc": {
-      "price": 7301.33,
-      "chg": 3.32796974881725
+      "price": 7430.93,
+      "chg": 3.2561209460022775
     },
     "ixic": {
-      "price": 24888.18,
-      "chg": 5.512218945597675
+      "price": 25187.15,
+      "chg": 3.1407221404592476
     },
     "stoxx": {
-      "price": 6120.59,
-      "chg": 0.747965070821305
+      "price": 6257.19,
+      "chg": 3.402751153474965
     }
   },
   "etfs": {
     "VWCE.DE": {
-      "price": 169.28,
-      "chg": 2.5939393939393947
+      "price": 170.36,
+      "chg": 5.368629391390405
     },
     "IWDA.AS": {
-      "price": 130.15,
-      "chg": 3.064618308520751
+      "price": 132.06,
+      "chg": 1.3740692408075472
     },
     "EQQQ.DE": {
-      "price": 633.2,
-      "chg": 5.62135112593829
+      "price": 633.4,
+      "chg": 7.029401824940863
     },
     "SUSW.L": {
-      "price": 14.23,
-      "chg": 3.078594712060853
+      "price": 14.305,
+      "chg": 2.434658073755817
     }
   },
   "stocks": {
     "NVDA": {
-      "price": 141.22,
-      "chg": 10.734729083352935
+      "price": 141.83,
+      "chg": 2.946940553095741
     },
     "AMD": {
-      "price": 512.84,
-      "chg": 22.02341296278673
+      "price": 481.1,
+      "chg": -5.142158602468548
     },
     "META": {
-      "price": 712.46,
-      "chg": 3.654668722902785
+      "price": 736.89,
+      "chg": 4.701619778346125
     },
     "AAPL": {
-      "price": 337.76,
-      "chg": -0.26280820906540275
+      "price": 345.67,
+      "chg": 5.153165211571806
     },
     "TSLA": {
-      "price": 393.33,
-      "chg": 12.647134633559576
+      "price": 393.52,
+      "chg": 4.65122463633221
     }
   },
   "commodities": {
     "gold": {
-      "price": 3690.2,
-      "chg": -1.2813996415291216
+      "price": 3635.3,
+      "chg": -0.016502104018259828
     },
     "silver": {
-      "price": 43.515,
-      "chg": 1.3437980343751412
+      "price": 42.735,
+      "chg": 1.9320214669051934
     },
     "wti": {
-      "price": 81.14,
-      "chg": 6.650893796004209
+      "price": 80.16,
+      "chg": -2.1723212106419343
     },
     "brent": {
-      "price": 88.29,
-      "chg": 6.156065889142725
+      "price": 87.33,
+      "chg": -3.6199095022624443
     },
     "gas": {
-      "price": 3.519,
-      "chg": -8.644859813084107
+      "price": 2.985,
+      "chg": -14.68991140325808
     },
     "copper": {
-      "price": 5.49,
-      "chg": 4.69107551487415
+      "price": 5.529,
+      "chg": 2.0864106351550875
     },
     "coffee": {
-      "price": 279.3,
-      "chg": -0.49875311720697446
+      "price": 285,
+      "chg": -0.4714510214772211
     },
     "wheat": {
-      "price": 550.5,
-      "chg": -2.176810306530431
+      "price": 549.75,
+      "chg": -1.390134529147982
     },
     "platina": {
-      "price": 1334.5,
-      "chg": 2.2135416666666736
+      "price": 1373.9,
+      "chg": 4.38383224433977
     }
   },
   "news": {
-    "generated": "2026-12-21T00:08:56.085Z",
+    "generated": "2026-12-28T00:33:20.123Z",
     "buckets": {
       "resumo": [
         {
-          "t": "Juros dos EUA mudam apostas nos mercados emergentes",
+          "t": "Dívida e inflação, as duas prioridades para De Cos",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 21:36:46 +0000",
-          "l": "https://eco.sapo.pt/2026/12/20/juros-dos-eua-mudam-apostas-nos-mercados-emergentes/"
+          "d": "Sun, 27 Dec 2026 19:31:44 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/divida-e-inflacao-as-duas-prioridades-por-esta-ordem-para-o-novo-presidente-do-bce/"
         },
         {
-          "t": "ECO da Semana: projeções do BdP, o 'Santa Rally' e o OE2027",
+          "t": "ECO da Semana: Inflação em Portugal e atas da Fed",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 17:18:37 +0000",
-          "l": "https://eco.sapo.pt/2026/12/20/eco-da-semana-projecoes-do-banco-de-portugal-o-santa-rally-e-o-oe2027/"
+          "d": "Sun, 27 Dec 2026 17:47:45 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/eco-da-semana-inflacao-em-portugal-atas-da-fed-e-lituania-na-presidencia-do-conselho-da-ue/"
         },
         {
           "t": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
@@ -128,54 +128,54 @@
           "l": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main"
         },
         {
-          "t": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "t": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
           "src": "BCE",
-          "d": "Fri, 18 Dec 2026 15:00:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+          "d": "Thu, 24 Dec 2026 08:00:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
         },
         {
-          "t": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+          "t": "The $10B question: Where is crypto safe after 2026?",
           "src": "Cointelegraph",
-          "d": "Sun, 20 Dec 2026 19:00:00 +0000",
-          "l": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sun, 27 Dec 2026 18:00:00 +0000",
+          "l": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
       "macro": [
         {
-          "t": "Juros dos EUA mudam apostas nos mercados emergentes",
+          "t": "Dívida e inflação, as duas prioridades para De Cos",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 21:36:46 +0000",
-          "l": "https://eco.sapo.pt/2026/12/20/juros-dos-eua-mudam-apostas-nos-mercados-emergentes/"
+          "d": "Sun, 27 Dec 2026 19:31:44 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/divida-e-inflacao-as-duas-prioridades-por-esta-ordem-para-o-novo-presidente-do-bce/"
         },
         {
-          "t": "ECO da Semana: projeções do BdP, o 'Santa Rally' e o OE2027",
+          "t": "ECO da Semana: Inflação em Portugal e atas da Fed",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 17:18:37 +0000",
-          "l": "https://eco.sapo.pt/2026/12/20/eco-da-semana-projecoes-do-banco-de-portugal-o-santa-rally-e-o-oe2027/"
+          "d": "Sun, 27 Dec 2026 17:47:45 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/eco-da-semana-inflacao-em-portugal-atas-da-fed-e-lituania-na-presidencia-do-conselho-da-ue/"
         },
         {
-          "t": "Inspeção automóvel: o que muda nas novas regras europeias?",
+          "t": "Bruxelas põe funcionários no papel de espiões",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 13:12:03 +0000",
-          "l": "https://eco.sapo.pt/descodificador/inspecao-automovel-o-que-muda-com-as-novas-regras-europeias/"
+          "d": "Sun, 27 Dec 2026 11:02:18 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/bruxelas-poe-funcionarios-no-papel-de-espioes/"
         },
         {
-          "t": "Lucro das seguradoras sobe 16,7% apesar das tempestades",
+          "t": "O paradoxo inflacionista",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 12:19:41 +0000",
-          "l": "https://eco.sapo.pt/2026/12/20/lucro-de-seguradoras-sobe-167-para-488-milhoes-de-euros-ate-junho-apesar-das-tempestades/"
+          "d": "Sun, 27 Dec 2026 10:53:43 +0000",
+          "l": "https://eco.sapo.pt/opiniao/o-paradoxo-inflacionista/"
         },
         {
-          "t": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "t": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
           "src": "BCE",
-          "d": "Fri, 18 Dec 2026 15:00:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+          "d": "Thu, 24 Dec 2026 08:00:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
         },
         {
-          "t": "ECB wage tracker at 2.7% in 2027",
+          "t": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
           "src": "BCE",
-          "d": "Fri, 18 Dec 2026 10:00:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+          "d": "Mon, 21 Dec 2026 12:00:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
         }
       ],
       "stocks": [
@@ -210,10 +210,10 @@
           "l": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main"
         },
         {
-          "t": "Juros dos EUA mudam apostas nos mercados emergentes",
+          "t": "Advogados nos EUA recebem até 320 mil dólares em bónus",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 21:36:46 +0000",
-          "l": "https://eco.sapo.pt/2026/12/20/juros-dos-eua-mudam-apostas-nos-mercados-emergentes/"
+          "d": "Sun, 27 Dec 2026 20:48:01 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/advogados-nos-eua-recebem-ate-320-mil-dolares-em-bonus/"
         }
       ],
       "commodities": [
@@ -244,84 +244,109 @@
       ],
       "cripto": [
         {
-          "t": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+          "t": "The $10B question: Where is crypto safe after 2026?",
           "src": "Cointelegraph",
-          "d": "Sun, 20 Dec 2026 19:00:00 +0000",
-          "l": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sun, 27 Dec 2026 18:00:00 +0000",
+          "l": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         },
         {
-          "t": "How the fight against financial crime is helping criminals",
+          "t": "The West is building walls. Build your plan B first",
           "src": "Cointelegraph",
-          "d": "Sun, 20 Dec 2026 14:00:00 +0000",
-          "l": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sun, 27 Dec 2026 14:00:00 +0000",
+          "l": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         },
         {
-          "t": "Here’s what happened in crypto today",
+          "t": "Bitcoin’s government adoption came with a hefty price tag in 2026",
           "src": "Cointelegraph",
-          "d": "Sun, 20 Dec 2026 12:15:00 +0000",
-          "l": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sun, 27 Dec 2026 12:00:00 +0000",
+          "l": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         },
         {
-          "t": "Microsoft accelerates post-quantum encryption development: Reuters",
+          "t": "US crypto regulation: The year in review and what’s at stake in 2027",
           "src": "Cointelegraph",
-          "d": "Sun, 20 Dec 2026 11:53:00 +0000",
-          "l": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sat, 26 Dec 2026 18:00:00 +0000",
+          "l": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         },
         {
-          "t": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+          "t": "EU’s MiCA crypto register shows cracks 2 years after rollout",
           "src": "Cointelegraph",
-          "d": "Sun, 20 Dec 2026 09:05:00 +0000",
-          "l": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "d": "Sat, 26 Dec 2026 12:00:00 +0000",
+          "l": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
-      "realestate": [],
+      "realestate": [
+        {
+          "t": "Rendas, luz, portagens e pão. Os preços que aumentam em 2027",
+          "src": "ECO",
+          "d": "Sun, 27 Dec 2026 00:12:29 +0000",
+          "l": "https://eco.sapo.pt/especiais/das-rendas-a-luz-das-portagens-ao-pao-os-precos-que-vao-aumentar-em-2027/"
+        },
+        {
+          "t": "Preço real das casas sobe 41,5% em Portugal em quatro anos",
+          "src": "ECO",
+          "d": "Sat, 26 Dec 2026 19:55:11 +0000",
+          "l": "https://eco.sapo.pt/2026/12/26/preco-real-das-casas-sobe-415-em-portugal-em-quatro-anos/"
+        }
+      ],
       "alternativos": [
         {
-          "t": "ECO da Semana: projeções do BdP, o 'Santa Rally' e o OE2027",
+          "t": "Dívida e inflação, as duas prioridades para De Cos",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 17:18:37 +0000",
-          "l": "https://eco.sapo.pt/2026/12/20/eco-da-semana-projecoes-do-banco-de-portugal-o-santa-rally-e-o-oe2027/"
+          "d": "Sun, 27 Dec 2026 19:31:44 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/divida-e-inflacao-as-duas-prioridades-por-esta-ordem-para-o-novo-presidente-do-bce/"
         },
         {
-          "t": "Governo brasileiro propõe adiar entrada da reforma fiscal",
+          "t": "ECO da Semana: Inflação em Portugal e atas da Fed",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 10:27:56 +0000",
-          "l": "https://eco.sapo.pt/2026/12/20/governo-brasileiro-propoe-adiar-entrada-em-vigor-da-reforma-fiscal/"
+          "d": "Sun, 27 Dec 2026 17:47:45 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/eco-da-semana-inflacao-em-portugal-atas-da-fed-e-lituania-na-presidencia-do-conselho-da-ue/"
         },
         {
-          "t": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "t": "O paradoxo inflacionista",
+          "src": "ECO",
+          "d": "Sun, 27 Dec 2026 10:53:43 +0000",
+          "l": "https://eco.sapo.pt/opiniao/o-paradoxo-inflacionista/"
+        },
+        {
+          "t": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
           "src": "BCE",
-          "d": "Fri, 18 Dec 2026 15:00:00 +0100",
-          "l": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+          "d": "Thu, 24 Dec 2026 08:00:00 +0100",
+          "l": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
         }
       ],
       "geral": [
         {
-          "t": "Juros dos EUA mudam apostas nos mercados emergentes",
+          "t": "Dívida e inflação, as duas prioridades para De Cos",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 21:36:46 +0000",
-          "l": "https://eco.sapo.pt/2026/12/20/juros-dos-eua-mudam-apostas-nos-mercados-emergentes/"
+          "d": "Sun, 27 Dec 2026 19:31:44 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/divida-e-inflacao-as-duas-prioridades-por-esta-ordem-para-o-novo-presidente-do-bce/"
         },
         {
-          "t": "ECO da Semana: projeções do BdP, o 'Santa Rally' e o OE2027",
+          "t": "ECO da Semana: Inflação em Portugal e atas da Fed",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 17:18:37 +0000",
-          "l": "https://eco.sapo.pt/2026/12/20/eco-da-semana-projecoes-do-banco-de-portugal-o-santa-rally-e-o-oe2027/"
+          "d": "Sun, 27 Dec 2026 17:47:45 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/eco-da-semana-inflacao-em-portugal-atas-da-fed-e-lituania-na-presidencia-do-conselho-da-ue/"
         },
         {
-          "t": "Inspeção automóvel: o que muda nas novas regras europeias?",
+          "t": "Bruxelas põe funcionários no papel de espiões",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 13:12:03 +0000",
-          "l": "https://eco.sapo.pt/descodificador/inspecao-automovel-o-que-muda-com-as-novas-regras-europeias/"
+          "d": "Sun, 27 Dec 2026 11:02:18 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/bruxelas-poe-funcionarios-no-papel-de-espioes/"
         },
         {
-          "t": "Aviação prevê recorde de passageiros no Natal",
+          "t": "Montenegro assinala mil dias \"sem promessas desgarradas\"",
           "src": "ECO",
-          "d": "Sun, 20 Dec 2026 21:28:50 +0000",
-          "l": "https://eco.sapo.pt/2026/12/20/aviacao-preve-recorde-de-passageiros-no-natal/"
+          "d": "Sun, 27 Dec 2026 21:36:13 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/montenegro-assinala-mil-dias-de-governacao-sem-promessas-desgarradas-ou-ilusoes/"
+        },
+        {
+          "t": "Advogados nos EUA recebem até 320 mil dólares em bónus",
+          "src": "ECO",
+          "d": "Sun, 27 Dec 2026 20:48:01 +0000",
+          "l": "https://eco.sapo.pt/2026/12/27/advogados-nos-eua-recebem-ate-320-mil-dolares-em-bonus/"
         }
       ]
     }
   },
-  "updated": "2026-12-21T00:08:56.085Z"
+  "updated": "2026-12-28T00:33:20.123Z"
 }
